@@ -1,0 +1,46 @@
+Feature,Importance
+SeniorCitizen,0.0020372151278235436
+tenure,0.09620709665163085
+MonthlyCharges,0.03455133890633173
+TotalCharges,0.05082748881349622
+gender_Female,0.00476727278922315
+gender_Male,0.00471333805350055
+Partner_No,0.0069912062784520035
+Partner_Yes,0.007337439405578342
+Dependents_No,0.009282570203009044
+Dependents_Yes,0.011428906854802617
+PhoneService_No,0.0013868458914566453
+PhoneService_Yes,0.0020408686827995183
+MultipleLines_No,0.005769993718910782
+MultipleLines_No phone service,0.0012976331040879818
+MultipleLines_Yes,0.006101865847119806
+InternetService_DSL,0.013631958129963323
+InternetService_Fiber optic,0.04288943850143156
+InternetService_No,0.006769837684076405
+OnlineSecurity_No,0.09445245098610772
+OnlineSecurity_No internet service,0.0036643880406112316
+OnlineSecurity_Yes,0.030670849240845205
+OnlineBackup_No,0.02726138142918206
+OnlineBackup_No internet service,0.0041912870498545
+OnlineBackup_Yes,0.008971904350637988
+DeviceProtection_No,0.01706458508680789
+DeviceProtection_No internet service,0.0031000339709544695
+DeviceProtection_Yes,0.004931081844086952
+TechSupport_No,0.07924993775900008
+TechSupport_No internet service,0.004870514425499024
+TechSupport_Yes,0.020535261349790477
+StreamingTV_No,0.004431041106114147
+StreamingTV_No internet service,0.005560171820324058
+StreamingTV_Yes,0.004829585308426052
+StreamingMovies_No,0.004891634065275392
+StreamingMovies_No internet service,0.008889982561612131
+StreamingMovies_Yes,0.005645130007083722
+Contract_Month-to-month,0.1417762699164028
+Contract_One year,0.023933520642643872
+Contract_Two year,0.06739487925837613
+PaperlessBilling_No,0.013421497359535689
+PaperlessBilling_Yes,0.015527345290525916
+PaymentMethod_Bank transfer (automatic),0.009064512239931804
+PaymentMethod_Credit card (automatic),0.011060694854097023
+PaymentMethod_Electronic check,0.07092489544454432
+PaymentMethod_Mailed check,0.0056528499480353375
